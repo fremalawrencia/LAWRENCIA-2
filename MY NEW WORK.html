@@ -113,8 +113,8 @@
     <img src="c:\Users\frema\Downloads\JWP.jpg" alt=" My Image">
     <form>
         <label for="name">LAWRENCIA:</label>
-        <input type="text" id="name" LAWRENCIA="name" placeholder=" LAWRENCIA FREMAH KONADU"><br><br>
-        <label for="courses">COURSES:</label>
+        <input type="text" id="name" LAWRENCIA="name" placeholder=" LAWRENCIA FREMAH KONADU"><br><br <label
+            for="courses">COURSES:</label>
         <select id="courses" name="courses">
             <option value="ALGEBRA">ALGEBRA</option>
             <option value="BASIC MECHANICS">BASIC MECHANICS</option>
@@ -129,6 +129,23 @@
         <button type="submit">SUBMIT</button>
     </form>
     <p id="result"></p>
+    <footer>
+        <p>&copy; 2026 Lawrencia Fremah Konadu. All rights reserved.</p>
+    </footer>
+    <script>
+        const form = document.querySelector('form');
+        const result = document.getElementById('result');
 
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const courses = document.getElementById('courses').value;
+            const email = document.getElementById('email').value;
+
+            result.textContent = `Name: ${name}, Courses: ${courses}, Email: ${email}`;
+        });
+    </script>
+</body>
 
 </html>
